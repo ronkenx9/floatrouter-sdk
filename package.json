@@ -1,0 +1,60 @@
+{
+  "name": "@floatrouter/sdk",
+  "version": "0.1.1",
+  "description": "Yield middleware for Circle Agent Wallets. Wrap any agent, route idle USDC into USYC, recall in seconds on Arc.",
+  "keywords": [
+    "circle",
+    "arc",
+    "usdc",
+    "usyc",
+    "yield",
+    "defi",
+    "agent",
+    "wallet",
+    "stablecoin"
+  ],
+  "homepage": "https://github.com/ronkenx9/floatrouter-sdk#readme",
+  "bugs": {
+    "url": "https://github.com/ronkenx9/floatrouter-sdk/issues"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/ronkenx9/floatrouter-sdk.git"
+  },
+  "license": "MIT",
+  "author": "FLOAT",
+  "type": "module",
+  "main": "./src/index.js",
+  "types": "./src/index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./src/index.d.ts",
+      "import": "./src/index.js"
+    }
+  },
+  "files": [
+    "src/**/*.js",
+    "src/**/*.js.map",
+    "src/**/*.d.ts",
+    "src/**/*.d.ts.map",
+    "README.md",
+    "LICENSE"
+  ],
+  "engines": {
+    "node": ">=18"
+  },
+  "scripts": {
+    "build": "tsc",
+    "prepublishOnly": "npm run build"
+  },
+  "publishConfig": {
+    "access": "public"
+  },
+  "dependencies": {
+    "ethers": "^6.16.0"
+  },
+  "devDependencies": {
+    "@types/node": "^25.8.0",
+    "typescript": "^6.0.3"
+  }
+}
